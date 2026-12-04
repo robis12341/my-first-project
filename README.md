@@ -1,4 +1,3 @@
 # my-first-project
 
-
-laboju issue #2
+Raivis loaboja issue #2
